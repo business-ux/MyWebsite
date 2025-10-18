@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stellar Ice Age LLP — Eco-Friendly Refrigerant Gases Worldwide</title>
+  <meta name="description" content="Stellar Ice Age LLP — global supplier of eco-friendly refrigerant gases. Clean, efficient, sustainable cooling solutions.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-bg {
+  background-image:
+    linear-gradient(180deg, rgba(6,30,50,0.85), rgba(4,18,34,0.85)),
+    url('images/background.jpg');
+  background-size: cover; /* делает, чтобы фото растягивалось на весь экран */
+  background-position: center; /* выравнивание по центру */
+  background-attachment: fixed; /* делает эффект “застывшего фона” */
+}
+
+    .frost {
+      background: rgba(255,255,255,0.03);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+    .gallery-img {
+      width:100%;
+      height:260px;
+      object-fit:cover;
+      border-radius:.5rem;
+      box-shadow:0 6px 18px rgba(2,6,23,0.3);
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-sky-50 via-white to-sky-100 text-slate-900">
+
+  <!-- NAV -->
+  <header class="fixed w-full z-30 bg-sky-900/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="#hero" class="flex items-center gap-3">
+          <img src="images/logo.png" alt="Logo"
+  class="w-12 h-12 object-cover rounded-full shadow-lg ring-2 ring-white/40 bg-white/20 p-1 transition-transform hover:scale-110">
+
+
+
+          <span class="font-semibold text-lg text-white">Stellar Ice Age LLP</span>
+        </a>
+        <nav class="hidden md:flex gap-6 items-center">
+          <a href="#about" class="text-white hover:underline">About</a>
+          <a href="#gases" class="text-white hover:underline">Our Gas</a>
+          <a href="#gallery" class="text-white hover:underline">Gallery</a>
+          <a href="#contact" class="text-white hover:underline">Contact</a>
+        </nav>
+        <div class="md:hidden">
+          <button id="menu-btn" class="p-2 rounded-md ring-1 ring-white/20 text-white">Menu</button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-sky-900/90">
+      <div class="px-4 pb-4 flex flex-col gap-3 text-white">
+        <a href="#about">About</a>
+        <a href="#gases">Our Gas</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-bg min-h-screen flex items-center justify-center text-center text-white">
+    <div class="max-w-3xl px-6 py-20">
+      <h1 class="text-5xl font-extrabold leading-tight">Stellar Ice Age LLP</h1>
+      <p class="mt-4 text-xl opacity-90">Delivering eco‑friendly refrigerant gases — clean, efficient and sustainable cooling for the modern world.</p>
+      <div class="mt-8 flex justify-center gap-4">
+        <a href="#about" class="px-6 py-3 rounded-full bg-white text-sky-900 font-semibold shadow-lg hover:opacity-90">Learn More</a>
+        <a href="#contact" class="px-6 py-3 rounded-full border border-white/30 hover:bg-white/10">Get in Touch</a>
+      </div>
+      <p class="mt-6 text-sm opacity-80">Email: <a href="mailto:business@stellariceage.com" class="underline">business@stellariceage.com</a></p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl font-bold text-slate-900">About Stellar Ice Age</h2>
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          Stellar Ice Age LLP is a global provider of eco‑friendly refrigerant gases. We are committed to redefining cooling technologies by introducing clean, sustainable and energy‑efficient refrigerants that reduce environmental impact.
+          Our gases are developed for modern air‑conditioning, refrigeration and industrial systems, supporting the global shift toward a greener planet.
+        </p>
+        <ul class="mt-6 space-y-3">
+          <li class="flex items-start gap-3"><span class="inline-block mt-1 bg-sky-100 text-sky-800 px-2 py-1 rounded">✔</span><span>Environmentally responsible gas solutions with high efficiency.</span></li>
+          <li class="flex items-start gap-3"><span class="inline-block mt-1 bg-sky-100 text-sky-800 px-2 py-1 rounded">✔</span><span>Certified purity and compliance with global standards.</span></li>
+          <li class="flex items-start gap-3"><span class="inline-block mt-1 bg-sky-100 text-sky-800 px-2 py-1 rounded">✔</span><span>Driving the transition to cleaner, sustainable cooling worldwide.</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="frost p-4 rounded-xl">
+          <img src="images/polar.jpg" alt="Arctic ice" class="gallery-img" />
+          <p class="mt-3 text-sm text-slate-600">Arctic purity and sustainability — the essence of Stellar Ice Age.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR GAS -->
+  <section id="gases" class="py-20 bg-sky-50">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-bold text-slate-900">Our Gas</h3>
+      <p class="mt-2 text-slate-600 max-w-2xl mx-auto">We specialize exclusively in eco‑friendly refrigerant gas — engineered for performance and sustainability in modern cooling systems.</p>
+      <div class="mt-8 grid md:grid-cols-1 gap-6">
+        <div class="p-6 rounded-xl frost">
+          <h4 class="font-semibold text-lg">Eco‑Friendly Refrigerant Gas</h4>
+          <p class="mt-2 text-slate-600">A new generation of sustainable refrigerant gas that provides efficient cooling with reduced global warming potential. Designed for automotive, industrial, and residential systems worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-20">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-bold text-slate-900">Gallery</h3>
+      <p class="mt-2 text-slate-600 max-w-2xl mx-auto">Inspired by purity, sustainability, and the frozen beauty of the planet.</p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <img src="images/polar-bear.jpg" alt="Polar bear" class="gallery-img" />
+<img src="images/ice.jpg" alt="Ice landscape" class="gallery-img" />
+<img src="images/lab.jpg" alt="Cryogenic lab" class="gallery-img" />
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-sky-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-bold text-slate-900">Contact</h3>
+      <p class="mt-2 text-slate-600">Reach us to learn more about our eco‑friendly refrigerant gas solutions.</p>
+      <p class="mt-4 text-slate-700">Email: <a href="mailto:business@stellariceage.com" class="underline">business@stellariceage.com</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 bg-sky-900 text-white text-center">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="font-semibold text-lg">Stellar Ice Age LLP</div>
+      <div class="text-sm opacity-80 mt-1">© 2025 Stellar Ice Age LLP. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', ()=>mobileMenu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
